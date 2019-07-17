@@ -78,3 +78,9 @@ With our plan created we can now get to the task at hand of actual deploying inf
 ```
 terraform apply project.tfplan
 ```
+
+## Run Ansible Plabooks 
+
+```
+ansible-playbook -i Hosts/inventory.env Playbooks/deploy-environment.yml
+```
